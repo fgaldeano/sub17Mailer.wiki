@@ -1,9 +1,17 @@
 # Bienvenidos a la wiki del mailer.
 
 ## Instalar la extension:
+
+### Para Google Chrome:
+
 Descarga el archivo de extension a tu ordenador: [Descargar Ahora](https://github.com/fgaldeano/sub17Mailer/raw/master/bin/sub17Mailer.crx)
 
 Luego arrastra el fichero descargado a una pestaña de chorme, y acepta el pedido de instalación.
+
+### Para Mozilla Firefox:
+Descarga el archivo de extension a tu ordenador: [Descargar Ahora](https://github.com/fgaldeano/sub17Mailer/raw/master/bin/ayudante_de_correos_para_sub17-1.0-an+fx.xpi)
+
+Luego arrastra el fichero descargado a una pestaña de firefox, y acepta el pedido de instalación.
 
 ## Usando la extension:
 En la página de juveniles aparecerá un nuevo ícono: ![mail](https://github.com/fgaldeano/sub17Mailer/raw/master/src/resources/mail.png)
