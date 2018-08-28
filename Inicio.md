@@ -20,7 +20,10 @@ Al clickear cada uno de esos íconos te completara el asunto y el cuerpo del mai
 
 Asegurate de que seleccionaste el mail correcto y si ves todo bien, envía el mail!
 
-Por defecto, esta configurado el hilo de conferencias de Arqueros, numero: 17084291.1, si ese no es el tu hilo o si cambio el hilo por uno nuevo, en la barra del chrome, a la derecha de la barra de direcciones, hay un icono: ![icono](https://github.com/fgaldeano/sub17Mailer/raw/master/src/resources/icon16.png), que al clickearlo te permite editar el hilo.
+Por defecto, esta configurado el hilo de conferencias de **Arqueros**, numero: **17084291.1**, si ese no es el tu hilo, ya sea porque no estas con Arqueros o porque se creo un nuevo hilo (se llenan a los 1000 mensajes), lo tenes que cambiar.
+
+Para cambiarlo, en la barra del chrome, a la derecha de la barra de direcciones, hay un icono: ![icono](https://github.com/fgaldeano/sub17Mailer/raw/master/src/resources/icon16.png), que al clickearlo te permite hacer exactamente eso.
+
 El hilo quedará guardado para futuros usos.
 
 Eso es todo.
