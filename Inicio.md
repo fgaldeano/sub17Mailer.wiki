@@ -20,8 +20,8 @@ Al hacer click en él seras redirigido a la página de enviar mails, con el usua
 
 También aparecerán en esa página, 4 nuevos íconos, uno por template que usamos:
 1. ![template1](https://github.com/fgaldeano/sub17Mailer/raw/master/src/resources/template1.png), para Normal.
-2. ![template2](https://github.com/fgaldeano/sub17Mailer/raw/master/src/resources/template2.png), para Mejores sin ligas de 4.
-3. ![template3](https://github.com/fgaldeano/sub17Mailer/raw/master/src/resources/template3.png), para Mejores sin amistosos.
+2. ![template2](https://github.com/fgaldeano/sub17Mailer/raw/master/src/resources/template2.png), para Mejores sin amistosos.
+3. ![template3](https://github.com/fgaldeano/sub17Mailer/raw/master/src/resources/template3.png), para Mejores sin ligas de 4.
 4. ![template4](https://github.com/fgaldeano/sub17Mailer/raw/master/src/resources/template4.png), para Mejores normal.
 
 Al clickear cada uno de esos íconos te completara el asunto y el cuerpo del mail.
