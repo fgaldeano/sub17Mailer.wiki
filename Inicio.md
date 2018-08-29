@@ -9,7 +9,7 @@ Descarga el archivo de extension a tu ordenador: [Descargar Ahora](https://githu
 Luego arrastra el fichero descargado a una pestaña de chorme, y acepta el pedido de instalación.
 
 ### Para Mozilla Firefox:
-Descarga el archivo de extension a tu ordenador: [Descargar Ahora](https://github.com/fgaldeano/sub17Mailer/raw/master/bin/ayudante_de_correos_para_sub17-1.0-an+fx.xpi)
+Descarga el archivo de extension a tu ordenador: [Descargar Ahora](https://github.com/fgaldeano/sub17Mailer/raw/master/bin/ayudante_de_correos_para_sub17-1.0.1-an+fx.xpi)
 
 Luego arrastra el fichero descargado a una pestaña de firefox, y acepta el pedido de instalación.
 
