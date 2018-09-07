@@ -13,6 +13,9 @@ Luego arrastra el fichero descargado a una pestaña de chorme, y acepta el pedid
 Aun no esta disponible.
 
 ## Usando la extension:
+
+### Para mandar mails de cracks
+
 En la página de juveniles aparecerá un nuevo ícono: ![mail](https://github.com/fgaldeano/sub17Mailer/raw/master/src/resources/mail.png)
 
 Al hacer click en él seras redirigido a la página de enviar mails, con el usuario dueño del jugador en el campo destinatario.
@@ -33,6 +36,12 @@ Para cambiarlo, en la barra del chrome, a la derecha de la barra de direcciones,
 
 El hilo quedará guardado para futuros usos.
 
+### Para exportar mejores jugadores a csv
+
+En la pagina de Los Mejores Jugadores de Hattirck, al buscar en Juveniles, aparecerá un link a exportar a csv, en la esquina superior derecha de la tabla.
+
+Haz click en el link, y guardá el csv donde mas te convenga.
+ 
 Eso es todo.
 
 Happy recruiting!
